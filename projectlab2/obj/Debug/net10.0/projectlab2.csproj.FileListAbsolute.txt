@@ -1,0 +1,14 @@
+C:\Users\shahi\source\repos\projectlab2\projectlab2\bin\Debug\net10.0\projectlab2.exe
+C:\Users\shahi\source\repos\projectlab2\projectlab2\bin\Debug\net10.0\projectlab2.deps.json
+C:\Users\shahi\source\repos\projectlab2\projectlab2\bin\Debug\net10.0\projectlab2.runtimeconfig.json
+C:\Users\shahi\source\repos\projectlab2\projectlab2\bin\Debug\net10.0\projectlab2.dll
+C:\Users\shahi\source\repos\projectlab2\projectlab2\bin\Debug\net10.0\projectlab2.pdb
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.AssemblyInfoInputs.cache
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.AssemblyInfo.cs
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.csproj.CoreCompileInputs.cache
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.dll
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\refint\projectlab2.dll
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.pdb
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\projectlab2.genruntimeconfig.cache
+C:\Users\shahi\source\repos\projectlab2\projectlab2\obj\Debug\net10.0\ref\projectlab2.dll

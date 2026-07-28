@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "8tYlWlrY0Hw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\shahi\\source\\repos\\projectlab2\\projectlab2\\projectlab2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shahi\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\shahi\\source\\repos\\projectlab2\\projectlab2\\projectlab2.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\shahi\\source\\repos\\projectlab2\\projectlab2\\projectlab2.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
